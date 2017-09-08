@@ -5,6 +5,7 @@ If you want help us with developing game, via pull requests, your pull request a
 * You must test your draft (if everything works, if doesn´t lag game, if looks cool, if is organized, etc.) before you add it as pull request.
 * Everytime you add new pull request, write there, why you created that pull request, describe content (where we can use it in our game, ex. in new level, etc.) and write, why you created it, etc.
 * Name of your files must contain WalogomCarvings_TypeOfWork_Name, so ex. WalogomCarvings_Object_TreeHouse or WalogomCarvings_Sound_VeryScaryHalloween.
+* Don´t forget to upload ALL ASSETS on GitHub, no only specific part of UE4/code, if you importing something from UE4 and that need your special asset.
 
 Those terms are for:
 * BluePrints
