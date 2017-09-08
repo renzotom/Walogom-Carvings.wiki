@@ -23,10 +23,13 @@ Those terms are for:
 
 ### Objects
 * Note: You can upload every style you want. We accept all, beacuse we want way, where players can help us with everything.
-* Formats for 3D objects should be .fbx.
+* Formats for 3D objects should be .FBX.
 
 ### 2D Graphics (images, textures...)
-* Formats for 2D graphics should be .png.
+* Formats for 2D graphics should be .PNG.
+
+### Audio
+* Formats for audio should be .WAV.
 
 ### Levels
 * If you want edit or add new level, you can use our other assets + create own, etc. But try, if all work.
