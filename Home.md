@@ -1,0 +1,3 @@
+Welcome to the Walogom-Carvings wiki!
+
+Here you can find some basic informations, about how to help us develop game, how to import files from GitHub to the Unreal Engine 4, how to export them from Unreal Engine 4 to GitHub, how to add pull requests, etc.....
