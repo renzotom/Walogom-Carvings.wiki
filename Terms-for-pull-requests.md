@@ -1,6 +1,7 @@
 If you want help us with developing game, via pull requests, your pull request and file, what you created or edited must meet following terms.
 
 # Together terms
+* Your pull requests, your work, drafts, etc. MUST BE ONLY FROM YOU! You can´t download or stole someone else pull requests, work, drafts, etc.
 * You must test your draft (if everything works, if doesn´t lag game, if looks cool, if is organized, etc.) before you add it as pull request.
 * Everytime you add new pull request, write there, why you created that pull request, describe content (where we can use it in our game, ex. in new level, etc.) and write, why you created it, etc.
 
