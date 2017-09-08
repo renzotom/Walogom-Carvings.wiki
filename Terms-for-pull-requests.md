@@ -30,6 +30,8 @@ Those terms are for:
 
 ### Audio
 * Formats for audio should be .WAV.
+* Music should have length about 1:30-3:00.
+* Sounds should have length about 0:01-0:10.
 
 ### Levels
 * If you want edit or add new level, you can use our other assets + create own, etc. But try, if all work.
