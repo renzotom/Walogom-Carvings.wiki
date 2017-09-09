@@ -3,16 +3,27 @@ About what is our game? That is Frequently asked question... So, we decided to w
 # Basic
 
 **Engine:** Unreal Engine 4
+
 **Dimension:** 3D
+
 **Platforms:** PC (other will be later)
+
 **Period:** Fantasy
+
 **Genre:** Adventure, Arcade (other will be later)
+
 **From age:** 6
+
 **For player(s):** One player (single player) (other will be later)
+
 **View:** First person view (other will be later)
+
 **Created:** September x, 2017
+
 **License:**
+
 **Last version:** [here](https://github.com/renzotom/Walogom-Carvings/milestones)
+
 **We want still develop game, so game description, storyline, features, gamemodes.... sometimes change.**
 
 # Game description
