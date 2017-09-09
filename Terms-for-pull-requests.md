@@ -23,6 +23,12 @@ Those terms are for:
 * Your BluePrint nodes must be organized and be clearly.
 * Your BluePrint can´t lag game.
 * Text used in BluePrints must be translatable, sometimes you can use special characters or images.
+* Don´t have too many branches! Instead of them use another method of Blueprint (Dirrect Communication, Blueprint Interface message calls, Event Dispatchers), we recommend see that [video](https://www.youtube.com/watch?v=EM_HYqQdToE)
+* Don´t use binding! Try find another way to do specific thing.
+* Don´t put too many nodes into one Blueprints!
+* Don´t have too many components to a Blueprints!
+* Don´t have a huge complicated hirerachy of Parent and Child Classes!
+* Try to keep your Blueprints simple!
 
 ### Objects
 * Note: You can upload every style you want. We accept all, beacuse we want way, where players can help us with everything.
