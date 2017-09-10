@@ -12,9 +12,7 @@ to implement them or give us even more ideas! Check our [main wiki page](https:/
 
 **Genre:** Fantasy, Adventure, Arcade (other will added be later)
 
-**For player(s):** One player (single player) (other will be later)
-
-**View:** First person view (other will be later)
+**For player(s):** One player (single player) (other will be added later)
 
 **Created:** September x, 2017
 
